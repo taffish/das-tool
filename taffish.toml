@@ -1,0 +1,49 @@
+[package]
+name = "das_tool"
+kind = "tool"
+version = "1.1.7"
+release = 1
+license = "Apache-2.0"
+main = "src/main.taf"
+
+[repository]
+url = "https://github.com/taffish/das-tool"
+
+[command]
+name = "taf-das_tool"
+
+[runtime]
+pipe = true
+command_mode = true
+
+[container]
+image = "ghcr.io/taffish/das-tool:1.1.7-r1"
+dockerfile = "docker/Dockerfile"
+build_platforms = "linux/amd64,linux/arm64"
+
+[meta]
+domain = "bio"
+categories = ["metagenomics", "genome-binning", "dereplication", "quality-assessment"]
+keywords = ["DAS Tool", "metagenome-assembled genomes", "MAG", "binning", "dereplication", "aggregation", "single-copy genes", "DIAMOND", "BLAST", "Prodigal"]
+description = "DAS Tool 1.1.7 for scoring and selecting an optimized non-redundant set of metagenomic bins."
+
+[upstream]
+name = "DAS Tool"
+type = "github"
+repo = "cmks/DAS_Tool"
+homepage = "https://github.com/cmks/DAS_Tool"
+manual = "https://github.com/cmks/DAS_Tool/blob/1.1.7/README.md"
+release_url = "https://github.com/cmks/DAS_Tool/releases/tag/1.1.7"
+downloads = "https://codeload.github.com/cmks/DAS_Tool/tar.gz/refs/tags/1.1.7"
+version = "1.1.7"
+license = "BSD-3-Clause-LBNL"
+citation = "Sieber CMK et al. Recovery of genomes from metagenomes via a dereplication, aggregation and scoring strategy. Nature Microbiology 3, 836-843 (2018)."
+doi = "10.1038/s41564-018-0171-1"
+pmid = "29807988"
+watch = "tags"
+
+[smoke]
+backend = "docker"
+timeout = 900
+exist = ["DAS_Tool", "Fasta_to_Contig2Bin.sh", "Contigs2Bin_to_Fasta.sh", "das-tool-smoke", "Rscript", "ruby", "prodigal", "pullseq", "diamond", "blastp", "makeblastdb", "bash", "sh", "perl", "gawk", "awk", "grep", "sed", "sort", "tr", "shuf", "split", "wc", "unzip", "tee", "mv", "rm", "mkdir", "readlink", "dirname", "basename", "cat"]
+test = ["das-tool-smoke identity", "das-tool-smoke helpers", "das-tool-smoke pipeline", "das-tool-smoke blast", "das-tool-smoke resume", "das-tool-smoke provenance"]
