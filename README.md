@@ -8,6 +8,16 @@ DAS Tool scores genome bins from multiple metagenomic binning tools and selects 
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**DAS Tool 1.1.7** includes the bacterial and archaeal single-copy gene database. Put the selected command after the TAFFISH launcher.
+
+- `DAS_Tool` scores and selects bins from assignments you supply. Initial binning programs are separate.
+- `Fasta_to_Contig2Bin.sh` converts FASTA bins to a table. `Contigs2Bin_to_Fasta.sh` converts a table and assembly to FASTA bins.
+- Bundled search and sequence tools include `diamond`, `blastp`, `makeblastdb`, `prodigal` and `pullseq`. USEARCH is excluded.
+
+The assembly must be uncompressed. Use simple paths without spaces or shell metacharacters.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
