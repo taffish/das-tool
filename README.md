@@ -8,7 +8,7 @@ DAS Tool is developed by the [DAS Tool project](https://github.com/cmks/DAS_Tool
 
 **TAFFISH Tool** · `das_tool` · `1.1.7-r1`
 
-📖 **Usage guide** — Explore commands and parameters on [TAFFISH Hub](https://taffish.github.io/en/apps/das_tool/1.1.7-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/das_tool/1.1.7-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/das-tool) and [GHCR](https://github.com/taffish/das-tool/pkgs/container/das-tool).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
