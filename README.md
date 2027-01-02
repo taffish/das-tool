@@ -2,9 +2,14 @@
 
 DAS Tool scores genome bins from multiple metagenomic binning tools and selects a nonredundant set.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+DAS Tool is developed by the [DAS Tool project](https://github.com/cmks/DAS_Tool). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `das_tool` · `1.1.7-r1` · [Upstream](https://github.com/cmks/DAS_Tool) · [TAFFISH Hub](https://taffish.github.io/en/apps/das_tool/1.1.7-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `das_tool` · `1.1.7-r1`
+
+📖 **Usage guide** — Explore commands and parameters on [TAFFISH Hub](https://taffish.github.io/en/apps/das_tool/1.1.7-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/das-tool) and [GHCR](https://github.com/taffish/das-tool/pkgs/container/das-tool).
 
 **[Installation](#installation) · [Data and Databases](#data-and-databases) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
